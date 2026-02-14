@@ -1,0 +1,9 @@
+# Virtual Environment
+venv/
+
+# Python Cache Files
+__pycache__/
+*.pyc
+
+# Raw DFIR Evidence (CRITICAL)
+data/raw/*
